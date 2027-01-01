@@ -1,0 +1,18 @@
+Kind: system
+Version: 1.0.0.2
+Date: 2027-01-01
+Where: v1.0.0.2
+List: 1f776ac4ed6627b54e8a898973fa6862db210c09aa0c6713c876cfe9d59910c3 1701 pawos-1.0.0.2.list
+Pack: 15730627 pawos-1.0.0.2.pack
+Part: guard|always|shield|Paw Guard|The firewall, the file guard and the scanners
+Part: drivers|always|chip|Drivers|For the hardware in your PC
+Part: looks|on|brush|Looks and sounds|Themes, wallpapers and system sounds
+Part: system|always|window|PawOS itself|Fixes, and what's new
+
+Dash worked ALL winter for this. And a few repairs came along.
+
+- A new wallpaper: Dash at the Beach. Right-click the desktop, Properties, Background, and pick him.
+- Files stay safe when a PC runs almost out of memory.
+- Sound for many newer Intel laptops that had none.
+- The Wi-Fi box by the clock closes when you click somewhere else.
+- The "Please wait" box at the start is dark from the first moment, like the picture in it.
