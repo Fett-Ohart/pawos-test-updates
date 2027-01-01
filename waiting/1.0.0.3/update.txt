@@ -1,0 +1,15 @@
+Kind: system
+Version: 1.0.0.3
+Date: 2027-01-01
+Where: v1.0.0.3
+List: 0cf13ff53ec1ca0759ab531a169fefca2383299db5fd0d1a1c36269da8aafdc5 1852 pawos-1.0.0.3.list
+Pack: 15816091 pawos-1.0.0.3.pack
+Part: guard|always|shield|Paw Guard|The firewall, the file guard and the scanners
+Part: drivers|always|chip|Drivers|For the hardware in your PC
+Part: looks|on|brush|Looks and sounds|Themes, wallpapers and system sounds
+Part: system|always|window|PawOS itself|Fixes, and what's new
+
+Repairs in how PawOS keeps your files and its memory. Nothing new to look at this time, Dash stays where he is.
+
+- PawOS stays steady when a PC runs out of memory. On the first start afterwards it makes one of its own files anew, that can take a moment.
+- Everything from 1.0.0.2 is in it too, for PCs that skipped that one.
