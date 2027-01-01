@@ -1,0 +1,27 @@
+Kind: system
+Version: 1.0.0.8
+Date: 2027-01-01
+Where: v1.0.0.8
+List: 61becd8ecc7697e4bbade277801536d0038a5d0eedd3a9645b19595fd2e29f55 8176 pawos-1.0.0.8.list
+Pack: 69391039 pawos-1.0.0.8.pack
+Part: guard|always|shield|Paw Guard|The firewall, the file guard and the scanners
+Part: drivers|always|chip|Drivers|For the hardware in your PC
+Part: looks|on|brush|Looks and sounds|Themes, wallpapers and system sounds
+Part: system|always|window|PawOS itself|Fixes, and what's new
+
+1.0.6: Firefox learns to sit still.
+
+- Firefox: it kept one processor busy all the time, even on an empty page. That's repaired, so it should run lighter.
+- Firefox: tabs should stop crashing on pages with newer kinds of pictures and videos, such as claude.ai.
+- Task Manager: End Task really ends a program that is stuck, and the number below the memory bars is never cut off.
+- Small programs and command windows start much faster on screens set above 100%.
+- The Control Panel looks like our drawing and asks "What do you want to change?"
+- New in the Start menu: "What is stuck". If a program hangs, open it and wait five seconds. It writes "stuck report.txt" on the desktop, with no window titles and nothing from your files.
+- Files that were read before open faster the next time.
+- The start sound plays with the paw animation.
+- Repairs for faults that can crash Explorer.
+- Makers' drivers: no blue screen at the restart after NVIDIA's whole installer, and its sound part goes in too.
+- NVIDIA cards: Overpaw can show the card's temperature, clock, load and power. New in the Start menu: "Spinning cubes (NVIDIA)", a first 3D test.
+- "Get Claude Code" finds Git again.
+- Signing in to Claude has a window of its own, and command windows know Ctrl+C for copying what you marked and Ctrl+V for pasting. Mark with the mouse, and a right-click pastes, too.
+- Everything from 1.0.0.2 to 1.0.0.7 is in it too.
