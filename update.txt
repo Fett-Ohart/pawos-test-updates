@@ -1,20 +1,17 @@
 PAWOS SIGNED 1
-ce3bdced79a7e46fca946721953973dc2e963f73d7feb5d17fc89db1aeaaf2857676e69da161bb44fb30b3fc69783569bf5298fc6685716baf83e07c413a0cae
+2859596604b467dec96c7021d4ebd4287a18458a687fb29a675de2c323851678b1a6447fd915662cf8ac228f710a948558f7c25f7958999765fc922ae56bdcd6
 Kind: system
-Version: 1.0.0.2
+Version: 1.0.0.3
 Date: 2027-01-01
-Where: v1.0.0.2
-List: 1f776ac4ed6627b54e8a898973fa6862db210c09aa0c6713c876cfe9d59910c3 1701 pawos-1.0.0.2.list
-Pack: 15730627 pawos-1.0.0.2.pack
+Where: v1.0.0.3
+List: 0cf13ff53ec1ca0759ab531a169fefca2383299db5fd0d1a1c36269da8aafdc5 1852 pawos-1.0.0.3.list
+Pack: 15816091 pawos-1.0.0.3.pack
 Part: guard|always|shield|Paw Guard|The firewall, the file guard and the scanners
 Part: drivers|always|chip|Drivers|For the hardware in your PC
 Part: looks|on|brush|Looks and sounds|Themes, wallpapers and system sounds
 Part: system|always|window|PawOS itself|Fixes, and what's new
 
-Dash worked ALL winter for this. And a few repairs came along.
+Repairs in how PawOS keeps your files and its memory. Nothing new to look at this time, Dash stays where he is.
 
-- A new wallpaper: Dash at the Beach. Right-click the desktop, Properties, Background, and pick him.
-- One way that files could get damaged when memory runs out is repaired. Another one is still being worked on, so no big games on this PC yet.
-- Sound for many newer Intel laptops that had none.
-- The Wi-Fi box by the clock closes when you click somewhere else.
-- The "Please wait" box at the start is dark from the first moment, like the picture in it.
+- PawOS stays steady when a PC runs out of memory. On the first start afterwards it makes one of its own files anew, that can take a moment.
+- Everything from 1.0.0.2 is in it too, for PCs that skipped that one.
