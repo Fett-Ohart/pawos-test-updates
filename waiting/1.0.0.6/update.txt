@@ -1,0 +1,19 @@
+Kind: system
+Version: 1.0.0.6
+Date: 2027-01-01
+Where: v1.0.0.6
+List: 9bb26803e05414eb0a9effcfa907077c7f371222724001ae55fcc8d8d39171a0 5334 pawos-1.0.0.6.list
+Pack: 36097206 pawos-1.0.0.6.pack
+Part: guard|always|shield|Paw Guard|The firewall, the file guard and the scanners
+Part: drivers|always|chip|Drivers|For the hardware in your PC
+Part: looks|on|brush|Looks and sounds|Themes, wallpapers and system sounds
+Part: system|always|window|PawOS itself|Fixes, and what's new
+
+1.0.4K: updates explain themselves, and no more zips.
+
+- Every update now explains itself. Before it goes in: "What does it do?". Afterwards: "What did it do?", also for all the ones before.
+- New in the Start menu: PawOS Speed Check. It measures this PC and puts a text report on the desktop.
+- The search in the Start menu finds what you mean, with proper names instead of raw files.
+- The sound chip is left alone between little sounds, so it shouldn't pop any more.
+- A device that runs is no longer called broken in the Device Manager ("problem 28").
+- Everything from 1.0.0.2 to 1.0.0.5 is in it too.
