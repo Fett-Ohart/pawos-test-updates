@@ -1,24 +1,21 @@
 PAWOS SIGNED 1
-67f0af9802ff63f7a75cd976a72e0ead9e3535e8cee7b6347d629c5f4e6a9ba0591f7a48cd7eebe40c3072f99e584d570e4e9ba672ffa681289e3a11e41959e5
+c9eeff2e9a30394e127be56b5b7a4da720cc063f56a89e3963be36c02a18d6219fd8c344a75ca5e093859e4ae376295c51e351f77884fa83dfb07611c6a7a4f6
 Kind: system
-Version: 1.0.0.4
+Version: 1.0.0.6
 Date: 2027-01-01
-Where: v1.0.0.4
-List: 64c57ee6ef21d62680b97013afce38daca00b6a45563bb8ad2f0313299313692 4613 pawos-1.0.0.4.list
-Pack: 34849740 pawos-1.0.0.4.pack
+Where: v1.0.0.6
+List: 9bb26803e05414eb0a9effcfa907077c7f371222724001ae55fcc8d8d39171a0 5334 pawos-1.0.0.6.list
+Pack: 36097206 pawos-1.0.0.6.pack
 Part: guard|always|shield|Paw Guard|The firewall, the file guard and the scanners
 Part: drivers|always|chip|Drivers|For the hardware in your PC
 Part: looks|on|brush|Looks and sounds|Themes, wallpapers and system sounds
 Part: system|always|window|PawOS itself|Fixes, and what's new
 
-The Internet Browser stops knocking PawOS over, and the windows you open every day look much better.
+1.0.4K: updates explain themselves, and no more zips.
 
-- Repaired: the blue screen that could come while the Internet Browser was busy. Big downloads should be faster, too.
-- My Computer and every folder have a bar on the left: your folders, the drives with how full they are, and what you can do there.
-- The Control Panel says in a sentence what each setting is for, and you can search it. Tools for experts are out of the way.
-- The Task Manager has smooth graphs, one for each processor, and shows the real load.
-- The Device Manager says in a sentence how your devices are doing. Update Driver only says "done" when the device really runs.
-- New: Pawparazzi takes pictures of your screen and records it, with sound. It's in the Start menu, and Win+Shift+R starts and stops a recording.
-- Overpaw knows the real names of graphics cards.
-- One network icon beside the clock instead of two.
-- Everything from 1.0.0.2 and 1.0.0.3 is in it too.
+- Every update now explains itself. Before it goes in: "What does it do?". Afterwards: "What did it do?", also for all the ones before.
+- New in the Start menu: PawOS Speed Check. It measures this PC and puts a text report on the desktop.
+- The search in the Start menu finds what you mean, with proper names instead of raw files.
+- The sound chip is left alone between little sounds, so it shouldn't pop any more.
+- A device that runs is no longer called broken in the Device Manager ("problem 28").
+- Everything from 1.0.0.2 to 1.0.0.5 is in it too.
