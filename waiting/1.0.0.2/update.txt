@@ -12,7 +12,7 @@ Part: system|always|window|PawOS itself|Fixes, and what's new
 Dash worked ALL winter for this. And a few repairs came along.
 
 - A new wallpaper: Dash at the Beach. Right-click the desktop, Properties, Background, and pick him.
-- Files stay safe when a PC runs almost out of memory.
+- One way that files could get damaged when memory runs out is repaired. Another one is still being worked on, so no big games on this PC yet.
 - Sound for many newer Intel laptops that had none.
 - The Wi-Fi box by the clock closes when you click somewhere else.
 - The "Please wait" box at the start is dark from the first moment, like the picture in it.
