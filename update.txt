@@ -1,17 +1,24 @@
 PAWOS SIGNED 1
-2859596604b467dec96c7021d4ebd4287a18458a687fb29a675de2c323851678b1a6447fd915662cf8ac228f710a948558f7c25f7958999765fc922ae56bdcd6
+67f0af9802ff63f7a75cd976a72e0ead9e3535e8cee7b6347d629c5f4e6a9ba0591f7a48cd7eebe40c3072f99e584d570e4e9ba672ffa681289e3a11e41959e5
 Kind: system
-Version: 1.0.0.3
+Version: 1.0.0.4
 Date: 2027-01-01
-Where: v1.0.0.3
-List: 0cf13ff53ec1ca0759ab531a169fefca2383299db5fd0d1a1c36269da8aafdc5 1852 pawos-1.0.0.3.list
-Pack: 15816091 pawos-1.0.0.3.pack
+Where: v1.0.0.4
+List: 64c57ee6ef21d62680b97013afce38daca00b6a45563bb8ad2f0313299313692 4613 pawos-1.0.0.4.list
+Pack: 34849740 pawos-1.0.0.4.pack
 Part: guard|always|shield|Paw Guard|The firewall, the file guard and the scanners
 Part: drivers|always|chip|Drivers|For the hardware in your PC
 Part: looks|on|brush|Looks and sounds|Themes, wallpapers and system sounds
 Part: system|always|window|PawOS itself|Fixes, and what's new
 
-Repairs in how PawOS keeps your files and its memory. Nothing new to look at this time, Dash stays where he is.
+The Internet Browser stops knocking PawOS over, and the windows you open every day look much better.
 
-- PawOS stays steady when a PC runs out of memory. On the first start afterwards it makes one of its own files anew, that can take a moment.
-- Everything from 1.0.0.2 is in it too, for PCs that skipped that one.
+- Repaired: the blue screen that could come while the Internet Browser was busy. Big downloads should be faster, too.
+- My Computer and every folder have a bar on the left: your folders, the drives with how full they are, and what you can do there.
+- The Control Panel says in a sentence what each setting is for, and you can search it. Tools for experts are out of the way.
+- The Task Manager has smooth graphs, one for each processor, and shows the real load.
+- The Device Manager says in a sentence how your devices are doing. Update Driver only says "done" when the device really runs.
+- New: Pawparazzi takes pictures of your screen and records it, with sound. It's in the Start menu, and Win+Shift+R starts and stops a recording.
+- Overpaw knows the real names of graphics cards.
+- One network icon beside the clock instead of two.
+- Everything from 1.0.0.2 and 1.0.0.3 is in it too.
