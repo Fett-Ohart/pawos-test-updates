@@ -1,0 +1,17 @@
+Kind: system
+Version: 1.0.0.7
+Date: 2027-01-01
+Where: v1.0.0.7
+List: be0a34b466fec54db6afbc1ae14653eff46a63e5be4c98be6d7fcad34b87f552 5862 pawos-1.0.0.7.list
+Pack: 40823487 pawos-1.0.0.7.pack
+Part: guard|always|shield|Paw Guard|The firewall, the file guard and the scanners
+Part: drivers|always|chip|Drivers|For the hardware in your PC
+Part: looks|on|brush|Looks and sounds|Themes, wallpapers and system sounds
+Part: system|always|window|PawOS itself|Fixes, and what's new
+
+1.0.5: a better Firefox, and the new Applications Manager.
+
+- Firefox repairs, part one: less stutter, and pages that hung on a loading circle should open. Part two comes with the next update.
+- The new Applications Manager: pick programs, get them from their makers, and see what has an update. Downloads wait in line.
+- The Device Manager says "Working" for a graphics chip that one of PawOS's own drivers runs, and explains it.
+- Everything from 1.0.0.2 to 1.0.0.6 is in it too.
